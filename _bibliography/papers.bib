@@ -8,27 +8,58 @@
 # ==================== A RANGER ===========================
 # ===================================================================
 
-
+@article{ernoult:hal-05665697,
+  TITLE = {{Benchmark study of pipe input impedance simulations and measurements for verification and validation in musical acoustics context}},
+  AUTHOR = {Ernoult, Augustin and Viala, Romain and Cabaret, J{\'e}r{\'e}my and Chabassier, Juliette and Colinot, Tom and Dalmont, Jean-Pierre and Doc, Jean-Baptiste and Fr{\'e}our, Vincent},
+  URL = {https://hal.science/hal-05665697},
+  JOURNAL = {{Acta Acustica}},
+  PUBLISHER = {{EDP Sciences}},
+  VOLUME = {10},
+  PAGES = {51},
+  YEAR = {2026},
+  DOI = {10.1051/aacus/2026048},
+  KEYWORDS = {Wind instruments ; Musical acoustics ; Linear acoustics ; Impedance simulation ; Impedance measurement},
+  PDF = {https://hal.science/hal-05665697v1/file/aacus260043_Benchmark-input-impedance.pdf},
+  HAL_ID = {hal-05665697},
+  HAL_VERSION = {v1},
+  ABBR={AA},
+  selected = {true}
+}
 
 # ===================================================================
 # =========================== PIANO MODEL ===========================
 # ===================================================================
-@article{castera:hal-04317501,
+@techreport{castera:hal-04317501,
   TITLE = {{Piano bridge mobility and longitudinal precursors}},
   AUTHOR = {Castera, Guillaume and Chabassier, Juliette and Fisette, Paul and Wagijo, Brad},
   URL = {https://inria.hal.science/hal-04317501},
   NUMBER = {RR-9530},
   PAGES = {46},
   INSTITUTION = {{Inria Bordeaux - Sud Ouest}},
-  JOURNAL = {Research Report},
   YEAR = {2023},
   MONTH = Dec,
-  KEYWORDS = {Piano bridge ; Soundboard ; Coupling ; Numerical simulation ; Power balance ; String orientation ; Transmitted power},
-  PDF = {https://inria.hal.science/hal-04317501/file/RR_9530.pdf},
+  KEYWORDS = {Transmitted power ; String orientation ; Power balance ; Numerical simulation ; Coupling ; Soundboard ; Piano bridge},
+  PDF = {https://inria.hal.science/hal-04317501v1/file/RR_9530.pdf},
   HAL_ID = {hal-04317501},
   HAL_VERSION = {v1},
-  abbr={preprint},
+  abbr={RR}
 }
+
+@softwareversion{castera:hal-04571401v1,
+  TITLE = {{Pianolib, C++ toolbox for piano simulation}},
+  AUTHOR = {Castera, Guillaume and Chabassier, Juliette},
+  URL = {https://hal.science/hal-04571401},
+  NOTE = {},
+  YEAR = {2024},
+  MONTH = May,
+  SWHID = {swh:1:dir:f958d002b91e3c3eb4f54d650d469b1b6e362cd2;origin=https://gitlab.inria.fr/pianotouch/pianolib;visit=swh:1:snp:f73f2a627655af0bc68a9babd4d7b9e63a77aaeb;anchor=swh:1:rev:a31b585ea0d444ab49f66c5642e2c6e280f07d2e},
+  REPOSITORY = {https://gitlab.inria.fr/pianotouch/pianolib},
+  LICENSE = {https://spdx.org/licenses/GPL-3.0},
+  HAL_ID = {hal-04571401},
+  HAL_VERSION = {v1},
+  abbr={SOFTWARE}
+}
+
 
 
 
@@ -301,6 +332,18 @@
 # ===================================================================
 # ==================== VISCOTHERMIQUE ==============================
 # ===================================================================
+
+
+@inproceedings{Thibault2024PortHamiltonianMM,
+  title={Port-Hamiltonian Macroscopic Modelling based on the Homogenisation Method: case of an acoustic pipe with a porous wall},
+  author={Alexis Thibault and Thomas H{\'e}lie and Henri Boutin and Juliette Chabassier},
+  journal={IFAC-PapersOnLine},
+  year={2024},
+  url={https://hal.science/hal-04612250v1/}, 
+  pdf={https://hal.science/hal-04612250v1/file/0-paper-LHMNC_HomogeneisationAndPHS.pdf},
+  abbr={IFAC24}
+}
+
 @article{thibault:hal-03794474,
   TITLE = {{Transmission line coefficients for viscothermal acoustics in conical tubes}},
   AUTHOR = {Thibault, Alexis and Chabassier, Juliette and Boutin, Henri and H{\'e}lie, Thomas},
@@ -317,8 +360,7 @@
   HAL_ID = {hal-03794474},
   HAL_VERSION = {v1},
   ABSTRACT = {Viscothermal acoustic propagation in gases contained in rigid straight or conical tubes is considered. Under the assumption that the wavelength is much larger than both the boundary layer thickness and the tube radius, pressure and flow are shown to be solutions of a pair of coupled 1D differential equations, formulated as transmission line equations involving complex loss coefficients. The derivation of these loss coefficients, which is usually accomplished in cylinders, is generalized here to conical geometries. In the well-kown case of circular cylinders, the Zwikker--Kosten (ZK) theory is recovered. For circular cones, the expression of the loss coefficients is derived. It involves complex-order spherical harmonics, instead of Bessel functions for circular cylinders, and makes the hydraulic radius appear as a natural relevant geometrical parameter. We show that replacing the classical radius by the hydraulic radius in the ZK theory provides an affordable and accurate approximation of the analytic model derived for cones. The proposed formulas are used to compute the input impedance of a cone, and compared with a 3D reference. In an ideal setting, using the spherical harmonics or the hydraulic radius in the 1D method accurately approximates the full 3D method, and allows to increase accuracy by approximately two orders of magnitude compared to the ZK theory.},
-  ABBR = {JSV},
-  selected = {true}
+  ABBR = {JSV}
 }
 
 
@@ -427,6 +469,26 @@
 # ===================================================================
 # ==================== QUADRATIZATION= ==============================
 # ===================================================================
+
+@article{castera:hal-04731901,
+  TITLE = {{Linearly implicit time integration scheme of Lagrangian systems via quadratization of a nonlinear kinetic energy. Application to a rotating flexible piano hammer shank}},
+  AUTHOR = {Castera, Guillaume and Chabassier, Juliette},
+  URL = {https://hal.science/hal-04731901},
+  JOURNAL = {{ESAIM: Mathematical Modelling and Numerical Analysis}},
+  PUBLISHER = {{Soci{\'e}t{\'e} de Math{\'e}matiques Appliqu{\'e}es et Industrielles (SMAI) / EDP}},
+  VOLUME = {58},
+  NUMBER = {5},
+  PAGES = {1881-1905},
+  YEAR = {2024},
+  MONTH = Sep,
+  DOI = {10.1051/m2an/2024049},
+  KEYWORDS = {Energy quadratization ; Scalar Auxiliary Variable ; Scalar Lagrangian Quadratization ; flexible piano hammer shank},
+  PDF = {https://hal.science/hal-04731901v1/file/m2an230209.pdf},
+  HAL_ID = {hal-04731901},
+  HAL_VERSION = {v1},
+  abbr={M2AN},
+  selected = {true}
+}
 
 @article{castera:hal-04182465,
   TITLE = {{Numerical analysis of quadratized schemes. Application to the simulation of the nonlinear piano string}},
@@ -585,6 +647,17 @@
 # ===================================================================
 # ==================== ANALYSE SCHEMAS ==============================
 # ===================================================================
+
+@article{Chabassier2024StabilityAS,
+  title={Stability and space/time convergence of St{\"o}rmer-Verlet time integration of the mixed formulation of linear wave equations},
+  author={Juliette Chabassier},
+  journal={ESAIM: Mathematical Modelling and Numerical Analysis},
+  year={2024},
+  DOI= "10.1051/m2an/2024047",
+  url= "https://doi.org/10.1051/m2an/2024047", 
+  PDF="https://www.esaim-m2an.org/articles/m2an/pdf/2024/04/m2an230218.pdf",
+  abbr={M2AN}
+}
 
 @article{chabassier:hal-04189789,
   TITLE = {{Stability and space/time convergence of St{\"o}rmer-Verlet time integration of the mixed formulation of linear wave equations}},
@@ -769,8 +842,7 @@
   PDF = {https://hal.archives-ouvertes.fr/hal-03309010/file/m2an200139.pdf},
   HAL_ID = {hal-03309010},
   HAL_VERSION = {v1},
-  abbr = {M2AN},
-  selected = {true}
+  abbr = {M2AN}
 }
 
 
@@ -805,6 +877,20 @@
 # ==================== BESSON ==============================
 # ===================================================================
 
+@techreport{viala:hal-04352706,
+  TITLE = {{Num{\'e}risation, valorisation et jumeaux num{\'e}riques d'instruments de musique du patrimoine}},
+  AUTHOR = {Viala, Romain and Chabassier, Juliette and Ernoult, Augustin and Jossic, Marguerite and van Baarsel, Tobias and Lambert, Elsa and Cecconi, C{\'e}cile},
+  URL = {https://inria.hal.science/hal-04352706},
+  NUMBER = {RR-9532},
+  INSTITUTION = {{Inria ; ITEMM ; Mus{\'e}e de la musique - Philharmonie de Paris}},
+  YEAR = {2023},
+  MONTH = Dec,
+  KEYWORDS = {heritage ; digital twin ; virtual restoration ; enhancement ; digitization ; valorisation ; restauration virtuelle ; jumeau num{\'e}rique ; patrimoine ; num{\'e}risation},
+  PDF = {https://inria.hal.science/hal-04352706v1/file/RR-9532%20%282%29.pdf},
+  HAL_ID = {hal-04352706},
+  HAL_VERSION = {v1},
+  abbr={RR}
+}
 
 @inproceedings{vanbaarsel:hal-03842072,
   TITLE = {{Understand and predict acoustic properties of heritage instruments: the case of a Besson trumpet of the Mus{\'e}e de la Musique of Paris}},
@@ -836,9 +922,34 @@
 
 }
 
+
 # ===================================================================
 # ==================== MODELISATION VENTS ===========================
 # ===================================================================
+
+@inproceedings{ernoult:hal-05289070,
+  TITLE = {{Copier et entendre les instruments de musique du patrimoine : apport combin{\'e} des m{\'e}thodes acoustiques num{\'e}riques et exp{\'e}rimentales}},
+  AUTHOR = {Ernoult, Augustin and Chabassier, Juliette and Viala, Romain and Jossic, Marguerite},
+  URL = {https://inria.hal.science/hal-05289070},
+  BOOKTITLE = {{2eme rencontres nationales sur les recherches en musique (RNRM'25)}},
+  ADDRESS = {La plaine Saint Denis, France},
+  YEAR = {2025},
+  MONTH = Mar,
+  PDF = {https://inria.hal.science/hal-05289070v1/file/patrimoine_besson_RNRM2025.pdf},
+  HAL_ID = {hal-05289070},
+  HAL_VERSION = {v1},
+  abbr={RNRM25}
+}
+
+@inproceedings{Ernoult2025AssessingTC,
+  title={Assessing the consistency of numerical models for wind instrument impedance},
+  author={Augustin Ernoult and J{\'e}r{\'e}my Cabaret and Juliette Chabassier and Tom Colinot and Jean Pierre Dalmont and Jean-Baptiste Doc and Vincent Fr{\'e}our and Romain Viala},
+  journal={Proceedings of the 11th Convention of the European Acoustics Association Forum Acusticum / EuroNoise 2025},
+  year={2025},
+  url={https://inria.hal.science/hal-05289207/},
+  pdf ={https://inria.hal.science/hal-05289207/file/numerical_benchmark_impedance_FA25.pdf},
+  ABBR = {AA25}
+}
 
 @inproceedings{chabassier:hal-03794382,
   TITLE = {Control parameters for reed wind instruments or organ pipes with reed induced flow},
@@ -1112,6 +1223,20 @@
 # ===================================================================
 # ==================== MEDIATION ===========================
 # ===================================================================
+
+@inproceedings{kegltourneix:hal-05663295,
+  TITLE = {{Expressive Musical Performance Controlled by Vocal Gestures}},
+  AUTHOR = {Kegl--Tourneix, No{\'e}mie and Larralde, Joseph and Chabassier, Juliette and Desainte-Catherine, Myriam},
+  URL = {https://hal.science/hal-05663295},
+  BOOKTITLE = {{Journ{\'e}es d'Informatique Musicale}},
+  ADDRESS = {Lille, France},
+  YEAR = {2026},
+  MONTH = Jun,
+  PDF = {https://hal.science/hal-05663295v1/file/Kegl-Tourneix_et_al-Expressive.pdf},
+  HAL_ID = {hal-05663295},
+  HAL_VERSION = {v1},
+  abbr={JIM}
+}
 
 @inproceedings{galet:hal-03514473,
   TITLE = {{Des outils de m{\'e}diation innovants inspir{\'e}s par des travaux de recherche : 3 exemples}},
